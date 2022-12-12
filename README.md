@@ -55,7 +55,7 @@ The models also assume the reader understand YY-male and neo-females.
 
 # Code run time
 
-Jupyter file takes between 20 minutes and 2 hours to run on USGS Pangeo or standard Windows Laptops in 2022.
+Each Jupyter file takes <2 minutes to run on a standard 2022 laptop.
 
 # Acknowledgments 
 
