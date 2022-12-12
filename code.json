@@ -1,0 +1,94 @@
+[
+      {
+    "name": "Simulations for comparing neo-female and YY-male release and direct mortality for the control of aqutic invasive species",
+    "organization": "U.S. Geological Survey",
+    "description": "This is Jupyter Notebooks supporting a paper examining the use of YY-males as a control tool.", 
+    "version": "1.0",
+    "status": "Production",
+
+    "permissions": {
+      "usageType": "openSource",
+      "licenses": [
+        {
+          "name": "Public Domain, CC0-1.0",
+          "URL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison/raw/main/LICENSE.md"
+        }
+      ]
+    },
+
+    "homepageURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison",
+    "downloadURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison/-/archive/main/yy-male-control-comparison-main.zip",
+    "disclaimerURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison/-/raw/main/DISCLAIMER.md",
+    "repositoryURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison.git",
+    "vcs": "git",
+
+    "laborHours": 600,
+
+    "tags": [
+	"aquatic invasive species",
+	"control",
+	"YY-males",
+	"fisheries"
+    ],
+
+    "languages": [
+	"Jupyter",
+	"Python",
+	"R"
+    ],
+
+    "contact": {
+	"name": "Richard A. Erickson",
+	"email": "rerickson@usgs.gov"
+    },
+    "date": {
+      "metadataLastUpdated": "2022-12-12"
+    }
+  },
+  {
+    "name": "Comparing direct mortality and YY-male release for the control of aqutic invasive species",
+    "organization": "U.S. Geological Survey",
+    "description": "This is Jupyter Notebooks supporting a paper examining the use of YY-males as a control tool.", 
+    "version": "1.0",
+    "status": "Production",
+
+    "permissions": {
+      "usageType": "openSource",
+      "licenses": [
+        {
+          "name": "Public Domain, CC0-1.0",
+          "URL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison/raw/v1.0/LICENSE.md"
+        }
+      ]
+    },
+
+    "homepageURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison",
+    "downloadURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison/-/archive/v1.0/yy-male-control-comparison-v1.0.zip",
+    "disclaimerURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison/-/raw/v1.0/DISCLAIMER.md",
+    "repositoryURL": "https://code.usgs.gov/umesc/quant-ecology/yy-male-control-comparison.git",
+    "vcs": "git",
+
+    "laborHours": 600,
+
+    "tags": [
+	"aquatic invasive species",
+	"control",
+	"YY-males",
+	"fisheries"
+    ],
+
+    "languages": [
+	"Jupyter",
+	"Python",
+	"R"
+    ],
+
+    "contact": {
+	"name": "Richard A. Erickson",
+	"email": "rerickson@usgs.gov"
+    },
+    "date": {
+      "metadataLastUpdated": "2022-12-12"
+    }
+  }
+]
