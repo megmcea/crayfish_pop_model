@@ -6,14 +6,14 @@
 #### Year of Origin:   202X (original publication)
 #### Year of Version:  202X
 #### Digital Object Identifier (DOI): https://doi.org/10.5066/XXXX
-#### USGS Information Product Data System (IPDS) no.: IP-XXX (internal agency tracking)
+#### USGS Information Product Data System (IPDS) no.: IP-149337 (internal agency tracking)
 
 ***
 
 _Suggested Citation:_
 
 Erickson RA and HM Thompson
-202X.
+2023.
 Simulations for comparing YY-male release and direct mortality for the control of aqutic invasive species.
 U.S. Geological Survey software release. Reston, Va.
 https://doi.org/10.5066/P9JCGE96.
