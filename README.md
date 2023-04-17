@@ -3,9 +3,9 @@
 #### Authors:          Richard A. Erickson and Hannah M. Thompson
 #### Point of contact: Richard A. Erickson (rerickson@usgs.gov)
 #### Repository Type:  _Jupyter Notebooks_ supporting publication
-#### Year of Origin:   202X (original publication)
-#### Year of Version:  202X
-#### Digital Object Identifier (DOI): https://doi.org/10.5066/XXXX
+#### Year of Origin:   2023 (original publication)
+#### Year of Version:  2023
+#### Digital Object Identifier (DOI): https://doi.org/10.5066/P9F10VL8
 #### USGS Information Product Data System (IPDS) no.: IP-149337 (internal agency tracking)
 
 ***
@@ -16,7 +16,7 @@ Erickson RA and HM Thompson
 2023.
 Simulations for comparing YY-male release and direct mortality for the control of aqutic invasive species.
 U.S. Geological Survey software release. Reston, Va.
-https://doi.org/10.5066/P9JCGE96.
+https://doi.org/10.5066/P9F10VL8.
 
 _Authors' [ORCID](https://orcid.org) nos.:_
 
