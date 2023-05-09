@@ -4,7 +4,7 @@
     "organization": "U.S. Geological Survey",
     "description": "This is Jupyter Notebooks supporting a paper examining the use of YY-males as a control tool.", 
     "version": "main",
-    "status": "Production",
+    "status": "Development",
 
     "permissions": {
       "usageType": "openSource",
@@ -43,6 +43,52 @@
     },
     "date": {
       "metadataLastUpdated": "2022-12-20"
+    }
+  },
+      {
+    "name": "Simulations for comparing neo-female and YY-male release and direct mortality for the control of aqutic invasive species",
+    "organization": "U.S. Geological Survey",
+    "description": "This is Jupyter Notebooks supporting a paper examining the use of YY-males as a control tool.", 
+    "version": "v1.0",
+    "status": "Production",
+
+    "permissions": {
+      "usageType": "openSource",
+      "licenses": [
+        {
+          "name": "Public Domain, CC0-1.0",
+          "URL": "https://code.usgs.gov/umesc/quant-ecology/monosex-control-within-integrated-pest-management/-/raw/v1.0/LICENSE.md"
+        }
+      ]
+    },
+
+    "homepageURL": "https://code.usgs.gov/umesc/quant-ecology/monosex-control-within-integrated-pest-management",
+    "downloadURL": "https://code.usgs.gov/umesc/quant-ecology/monosex-control-within-integrated-pest-management/-/archive/v1.0/monosex-control-within-integrated-pest-management-v1.0.zip",
+    "disclaimerURL": "https://code.usgs.gov/umesc/quant-ecology/monosex-control-within-integrated-pest-management/-/raw/v1.0/DISCLAIMER.md",
+    "repositoryURL": "https://code.usgs.gov/umesc/quant-ecology/monosex-control-within-integrated-pest-management.git",
+    "vcs": "git",
+
+    "laborHours": 600,
+
+    "tags": [
+	"aquatic invasive species",
+	"control",
+	"YY-males",
+	"fisheries"
+    ],
+
+    "languages": [
+	"Jupyter",
+	"Python",
+	"R"
+    ],
+
+    "contact": {
+	"name": "Richard A. Erickson",
+	"email": "rerickson@usgs.gov"
+    },
+    "date": {
+      "metadataLastUpdated": "2023-05-09"
     }
   }
 ]
